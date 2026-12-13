@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>域流 · 实验工作区</title>
+    <link rel="icon" href="/brand.svg" />
+    <link rel="stylesheet" href="/theme.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/training-monitor.css" />
+  </head>
+  <body class="yl-ui">
+    <header class="workspace-nav">
+      <strong class="brand"><img src="/brand.svg" width="32" height="32" alt="" /><span>域流<small>交通预测实验室</small></span></strong>
+      <nav id="nav" class="yl-nav" aria-label="实验页面"></nav>
+      <div class="side-system"><strong>运行环境</strong><span id="ws-device">读取本机配置…</span></div>
+    </header>
+    <main>
+      <section class="studio">
+        <div>
+          <small>PeMS08 <span aria-hidden="true">/</span> 多站点交通预测</small>
+          <h1 id="title">数据探索</h1>
+        </div>
+        <div class="mode">
+          <label id="resume-wrap">继续现场实验<select id="resume"><option value="">读取本机实验…</option></select></label>
+          <label
+            >实验模式<select id="mode">
+              <option value="live">现场实验</option>
+              <option value="history">历史实验</option>
+            </select></label
+          ><button id="new">新建现场实验</button>
+        </div>
+      </section>
+      <section class="context">
+        <div><b id="source">现场实验</b><span id="identity">未加载数据集</span></div>
+        <label id="archive-wrap" hidden>归档实验<select id="archive"></select></label
+        ><label>当前 Run<select id="runs"></select></label>
+      </section>
+      <details class="machine">
+        <summary>本机运行配置</summary>
+        <p id="machine"></p>
+      </details>
+      <p id="message" role="status"></p>
+      <div id="panel"></div>
+      <footer>域流 · PeMS08 实验工作区</footer>
+    </main>
+    <script src="/training-monitor.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

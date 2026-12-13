@@ -1,0 +1,35 @@
+/* Domain flow workspace. Add .yl-ui to the page that opts into these tokens. */
+.yl-ui {
+  --yl-canvas:#f4f6f2; --yl-surface:#fff; --yl-surface-sage:#edf2e9;
+  --yl-forest:#103f32; --yl-action:#185a43; --yl-selected:#deebdf;
+  --yl-text:#192f26; --yl-muted:#52675b; --yl-border:#cfdbd1;
+  --yl-chart-base:#9bb7a2; --yl-chart-grid:#dce6dd; --yl-chart-grid-dark:#416c58;
+  --yl-chart-lime:#d4eea7; --yl-chart-sage:#89aa97;
+  --yl-observed:#185a43; --yl-forecast:#a9512b; --yl-validation:#4d697e;
+  --yl-focus:#35886c; --yl-disabled:#65746a;
+  --yl-font:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  --yl-page:40px; --yl-module:21px; --yl-card:17px; --yl-body:15px;
+  --yl-data:14px; --yl-label:13px; --yl-axis:12px; --yl-metric:40px; --yl-finding:64px;
+  --yl-s1:4px; --yl-s2:8px; --yl-s3:12px; --yl-s4:16px; --yl-s5:20px; --yl-s6:24px;
+  --yl-radius:12px; --yl-control-radius:7px; --yl-control:38px; --yl-table-row:40px;
+  --yl-panel-pad:var(--yl-s5); --yl-gap:var(--yl-s4);
+  font:var(--yl-body)/1.55 var(--yl-font); color:var(--yl-text); background:var(--yl-canvas);
+  font-variant-numeric:tabular-nums;
+}
+.yl-ui :is(button,select,summary,a):focus-visible {outline:2px solid var(--yl-focus);outline-offset:3px}
+.yl-ui :is(select,button,.yl-button) {font-family:inherit;font-size:var(--yl-data);border:1px solid var(--yl-border);border-radius:var(--yl-control-radius);min-height:var(--yl-control);background:var(--yl-surface);color:var(--yl-text);padding:4px 10px}
+.yl-ui :is(select,button,.yl-button):enabled:hover,.yl-ui .yl-button[href]:hover {border-color:var(--yl-action)}
+.yl-ui :is(button,.yl-button):active {background:var(--yl-selected)}
+.yl-ui :is(button,select):disabled {color:var(--yl-disabled);background:var(--yl-canvas);cursor:default}
+.yl-ui :is(.yl-nav,#modules) a {border-radius:var(--yl-control-radius);font-size:var(--yl-data)}
+.yl-ui :is(.yl-nav,#modules) a:hover {background:var(--yl-surface-sage);text-decoration:none}
+.yl-ui :is(.yl-nav,#modules) a[aria-current] {background:var(--yl-selected);color:var(--yl-action);font-weight:700}
+.yl-ui :is(.yl-card,.benchmarks,.feature,.pm-main,.pm-side,.pm-graph,.pm-details) {border:1px solid var(--yl-border);border-radius:var(--yl-radius);padding:var(--yl-panel-pad);background:var(--yl-surface)}
+.yl-ui :is(.yl-card,.benchmarks,.pm-side,.pm-graph) h3 {font-size:var(--yl-module)}
+.yl-ui table {font-size:var(--yl-data);font-variant-numeric:tabular-nums}
+.yl-ui :is(th,td) {height:var(--yl-table-row);border-color:var(--yl-border)}
+.yl-ui thead th {font-size:var(--yl-label);color:var(--yl-muted);background:var(--yl-surface-sage)}
+.yl-ui :is(.pm-caption,.pm-rank-scope,.runner-up,.method-note) {font-size:var(--yl-label)}
+@media(max-width:650px){
+  .yl-ui{--yl-panel-pad:16px;--yl-gap:12px;--yl-control:44px;--yl-page:34px;--yl-finding:56px}
+}

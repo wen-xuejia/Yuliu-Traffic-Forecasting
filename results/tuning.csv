@@ -1,0 +1,3 @@
+﻿model,architecture,hidden,calendar,augmentation,best_epoch,val_mae,selected
+gru_time,gru,16,True,False,9,15.4722761744423,False
+gru_time,gru,32,True,False,10,15.42723213480755,True

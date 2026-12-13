@@ -1,0 +1,62 @@
+gru_time     h=16 epoch=01  val MAE=17.201
+gru_time     h=16 epoch=02  val MAE=16.357
+gru_time     h=16 epoch=03  val MAE=15.990
+gru_time     h=16 epoch=04  val MAE=15.831
+gru_time     h=16 epoch=05  val MAE=15.727
+gru_time     h=16 epoch=06  val MAE=15.603
+gru_time     h=16 epoch=07  val MAE=15.625
+gru_time     h=16 epoch=08  val MAE=15.681
+gru_time     h=16 epoch=09  val MAE=15.472
+gru_time     h=16 epoch=10  val MAE=15.504
+gru_time     h=32 epoch=01  val MAE=16.663
+gru_time     h=32 epoch=02  val MAE=16.280
+gru_time     h=32 epoch=03  val MAE=15.869
+gru_time     h=32 epoch=04  val MAE=15.695
+gru_time     h=32 epoch=05  val MAE=15.556
+gru_time     h=32 epoch=06  val MAE=15.554
+gru_time     h=32 epoch=07  val MAE=15.604
+gru_time     h=32 epoch=08  val MAE=15.564
+gru_time     h=32 epoch=09  val MAE=15.560
+gru_time     h=32 epoch=10  val MAE=15.427
+gru_robust   h=32 epoch=01  val MAE=17.105
+gru_robust   h=32 epoch=02  val MAE=16.638
+gru_robust   h=32 epoch=03  val MAE=16.226
+gru_robust   h=32 epoch=04  val MAE=16.062
+gru_robust   h=32 epoch=05  val MAE=15.814
+gru_robust   h=32 epoch=06  val MAE=15.638
+gru_robust   h=32 epoch=07  val MAE=15.699
+gru_robust   h=32 epoch=08  val MAE=15.686
+gru_robust   h=32 epoch=09  val MAE=15.810
+gru_robust   h=32 epoch=10  val MAE=15.514
+gru_plain    h=32 epoch=01  val MAE=17.001
+gru_plain    h=32 epoch=02  val MAE=17.091
+gru_plain    h=32 epoch=03  val MAE=16.668
+gru_plain    h=32 epoch=04  val MAE=16.571
+gru_plain    h=32 epoch=05  val MAE=16.537
+gru_plain    h=32 epoch=06  val MAE=16.449
+gru_plain    h=32 epoch=07  val MAE=16.630
+gru_plain    h=32 epoch=08  val MAE=16.494
+gru_plain    h=32 epoch=09  val MAE=16.379
+gru_plain    h=32 epoch=10  val MAE=16.263
+lstm_time    h=32 epoch=01  val MAE=16.409
+lstm_time    h=32 epoch=02  val MAE=15.955
+lstm_time    h=32 epoch=03  val MAE=15.617
+lstm_time    h=32 epoch=04  val MAE=15.661
+lstm_time    h=32 epoch=05  val MAE=15.546
+lstm_time    h=32 epoch=06  val MAE=15.554
+lstm_time    h=32 epoch=07  val MAE=15.646
+lstm_time    h=32 epoch=08  val MAE=15.600
+lstm_time    h=32 epoch=09  val MAE=15.450
+lstm_time    h=32 epoch=10  val MAE=15.418
+persistence  clean  MAE=17.415  RMSE=26.437
+persistence  gap15  MAE=22.209  RMSE=34.532
+daily        clean  MAE=35.145  RMSE=61.298
+daily        gap15  MAE=35.145  RMSE=61.298
+gru_plain    clean  MAE=15.666  RMSE=24.029
+gru_plain    gap15  MAE=21.769  RMSE=32.847
+gru_time     clean  MAE=14.890  RMSE=23.034
+gru_time     gap15  MAE=20.057  RMSE=31.340
+lstm_time    clean  MAE=14.844  RMSE=22.907
+lstm_time    gap15  MAE=19.379  RMSE=30.491
+gru_robust   clean  MAE=14.878  RMSE=22.935
+gru_robust   gap15  MAE=17.736  RMSE=28.008

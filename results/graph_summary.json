@@ -1,0 +1,310 @@
+{
+  "contextStations": 63,
+  "targetStations": 16,
+  "targetLinks": 50,
+  "epochs": 10,
+  "models": {
+    "tcn_time": {
+      "model": "tcn_time",
+      "architecture": "tcn",
+      "hidden": 32,
+      "calendar": true,
+      "augmentation": false,
+      "best_epoch": 10,
+      "val_mae": 15.117329980836507,
+      "seconds": 6.26,
+      "parameters": 6915
+    },
+    "transformer_time": {
+      "model": "transformer_time",
+      "architecture": "transformer",
+      "hidden": 32,
+      "calendar": true,
+      "augmentation": false,
+      "best_epoch": 10,
+      "val_mae": 15.05843832990224,
+      "seconds": 17.44,
+      "parameters": 17795
+    },
+    "gcn_tcn": {
+      "model": "gcn_tcn",
+      "architecture": "gcn_tcn",
+      "hidden": 32,
+      "calendar": true,
+      "augmentation": true,
+      "best_epoch": 10,
+      "val_mae": 15.242715342524336,
+      "seconds": 6.09,
+      "parameters": 9699
+    },
+    "gcn_tcn_self": {
+      "model": "gcn_tcn_self",
+      "architecture": "gcn_tcn",
+      "hidden": 32,
+      "calendar": true,
+      "augmentation": true,
+      "best_epoch": 6,
+      "val_mae": 15.36846018990272,
+      "seconds": 6.07,
+      "parameters": 9699
+    }
+  },
+  "metrics": [
+    {
+      "model": "tcn_time",
+      "scenario": "clean",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 14.638812031371907,
+      "rmse": 22.583524161196365
+    },
+    {
+      "model": "tcn_time",
+      "scenario": "clean",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 13.464948238670539,
+      "rmse": 20.279290818073356
+    },
+    {
+      "model": "tcn_time",
+      "scenario": "clean",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 14.655724698825994,
+      "rmse": 22.61893956417623
+    },
+    {
+      "model": "tcn_time",
+      "scenario": "clean",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 15.795763156619191,
+      "rmse": 24.641035439408164
+    },
+    {
+      "model": "tcn_time",
+      "scenario": "gap15",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 20.68700570690001,
+      "rmse": 31.892134656988343
+    },
+    {
+      "model": "tcn_time",
+      "scenario": "gap15",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 19.928284190941596,
+      "rmse": 30.459678584755967
+    },
+    {
+      "model": "tcn_time",
+      "scenario": "gap15",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 20.65535925014939,
+      "rmse": 31.913919496170934
+    },
+    {
+      "model": "tcn_time",
+      "scenario": "gap15",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 21.477373679609045,
+      "rmse": 33.242058929069216
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "clean",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 14.65031942396788,
+      "rmse": 22.601173662085465
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "clean",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 13.555123633047529,
+      "rmse": 20.40434282974122
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "clean",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 14.652212209947793,
+      "rmse": 22.591213022733964
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "clean",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 15.743622428908315,
+      "rmse": 24.61176630311365
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "gap15",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 20.988242618993134,
+      "rmse": 32.704469721436666
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "gap15",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 20.018025692024693,
+      "rmse": 30.78757488726808
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "gap15",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 20.39317924915183,
+      "rmse": 31.949061574248333
+    },
+    {
+      "model": "transformer_time",
+      "scenario": "gap15",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 22.553522915802876,
+      "rmse": 35.21547552379283
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "clean",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 14.76148176305268,
+      "rmse": 22.607174696169693
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "clean",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 13.604739451300071,
+      "rmse": 20.44117680998053
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "clean",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 14.81903281648614,
+      "rmse": 22.665068521083516
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "clean",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 15.860673021371833,
+      "rmse": 24.52969634518759
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "gap15",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 16.582422563617357,
+      "rmse": 26.105383691135486
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "gap15",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 15.750347378067891,
+      "rmse": 24.63207913041607
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "gap15",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 16.69202085025708,
+      "rmse": 26.199226999103477
+    },
+    {
+      "model": "gcn_tcn",
+      "scenario": "gap15",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 17.304899462527096,
+      "rmse": 27.410478933184965
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "clean",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 14.76367997676904,
+      "rmse": 22.766583340978002
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "clean",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 13.680340131445087,
+      "rmse": 20.56494235944872
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "clean",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 14.785895597227496,
+      "rmse": 22.807411811340305
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "clean",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 15.824804201634539,
+      "rmse": 24.735744647889167
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "gap15",
+      "horizon_min": 0,
+      "n": 179616,
+      "mae": 17.8681572770294,
+      "rmse": 28.145480129190705
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "gap15",
+      "horizon_min": 5,
+      "n": 59872,
+      "mae": 17.31646466709948,
+      "rmse": 27.075904008543645
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "gap15",
+      "horizon_min": 10,
+      "n": 59872,
+      "mae": 17.873583496039018,
+      "rmse": 28.148244839773668
+    },
+    {
+      "model": "gcn_tcn_self",
+      "scenario": "gap15",
+      "horizon_min": 15,
+      "n": 59872,
+      "mae": 18.414423667949702,
+      "rmse": 29.173204994794304
+    }
+  ]
+}

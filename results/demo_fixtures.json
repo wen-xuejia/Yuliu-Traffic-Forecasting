@@ -1,0 +1,866 @@
+[
+  {
+    "model": "persistence",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      134.0,
+      134.0,
+      134.0
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "persistence",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      313.0,
+      313.0,
+      313.0
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "persistence",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      546.0,
+      546.0,
+      546.0
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "persistence",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "persistence",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      140.0,
+      140.0,
+      140.0
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "persistence",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      268.0,
+      268.0,
+      268.0
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "persistence",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      597.0,
+      597.0,
+      597.0
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "persistence",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      149.0,
+      156.0,
+      152.0
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      280.0,
+      278.0,
+      237.0
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      612.0,
+      574.0,
+      527.0
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      5.0,
+      1.0,
+      3.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      149.0,
+      156.0,
+      152.0
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      280.0,
+      278.0,
+      237.0
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      612.0,
+      574.0,
+      527.0
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "daily",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      5.0,
+      1.0,
+      3.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      138.32972717285156,
+      136.6247100830078,
+      137.85975646972656
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      300.9599914550781,
+      299.83905029296875,
+      298.6812438964844
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      553.7120361328125,
+      556.9361572265625,
+      556.8128662109375
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      1.8548049926757812,
+      1.6208763122558594,
+      1.727304458618164
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      151.1909942626953,
+      149.06443786621094,
+      153.39198303222656
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      266.91552734375,
+      267.62506103515625,
+      267.5057067871094
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      578.0184326171875,
+      578.1299438476562,
+      572.7120361328125
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "gru_plain",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      2.3013687133789062,
+      1.93414306640625,
+      2.4197463989257812
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      128.44728088378906,
+      117.53279113769531,
+      120.10360717773438
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      293.87554931640625,
+      294.00286865234375,
+      292.5697937011719
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      552.6597290039062,
+      546.8301391601562,
+      544.835205078125
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      0.8112564086914062,
+      0.0,
+      0.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      125.10653686523438,
+      114.01814270019531,
+      115.61715698242188
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      266.8432312011719,
+      269.02117919921875,
+      269.16595458984375
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      558.5430297851562,
+      549.7465209960938,
+      542.6600341796875
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "gru_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      130.6840057373047,
+      125.2972412109375,
+      124.04910278320312
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      294.39404296875,
+      294.9139709472656,
+      294.131591796875
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      545.8231811523438,
+      542.0591430664062,
+      539.5986938476562
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      0.8564395904541016,
+      0.22686004638671875,
+      0.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      136.47348022460938,
+      132.6644287109375,
+      128.3760223388672
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      277.15850830078125,
+      280.0530700683594,
+      278.7655944824219
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      581.0831298828125,
+      577.2664184570312,
+      573.705322265625
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "lstm_time",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      0.5246562957763672,
+      0.05669212341308594,
+      0.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      131.16427612304688,
+      121.94271850585938,
+      121.93171691894531
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      292.4914855957031,
+      292.70562744140625,
+      292.3485412597656
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      548.31640625,
+      545.2012939453125,
+      542.4822998046875
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "clean",
+    "gap": 0,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      1.1936454772949219,
+      0.0,
+      0.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14111,
+    "station": 0,
+    "station_pos": 0,
+    "prediction": [
+      129.8399200439453,
+      122.32769775390625,
+      121.49720764160156
+    ],
+    "truth": [
+      109.0,
+      132.0,
+      129.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 14257,
+    "station": 67,
+    "station_pos": 6,
+    "prediction": [
+      277.8481750488281,
+      281.44036865234375,
+      280.94427490234375
+    ],
+    "truth": [
+      297.0,
+      308.0,
+      303.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 15766,
+    "station": 123,
+    "station_pos": 11,
+    "prediction": [
+      545.778076171875,
+      545.5479736328125,
+      535.7861328125
+    ],
+    "truth": [
+      579.0,
+      560.0,
+      541.0
+    ]
+  },
+  {
+    "model": "gru_robust",
+    "scenario": "gap15",
+    "gap": 3,
+    "origin": 17852,
+    "station": 169,
+    "station_pos": 15,
+    "prediction": [
+      0.37904930114746094,
+      0.0,
+      0.0
+    ],
+    "truth": [
+      3.0,
+      2.0,
+      6.0
+    ]
+  }
+]

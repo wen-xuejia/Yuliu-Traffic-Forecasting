@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>域流 · 答辩演示</title>
+  <link rel="icon" type="image/svg+xml" href="demo/icons/yuliu.svg">
+  <style id="entry-style">
+    :root { color-scheme: light; }
+    body { margin:0; background:#f3f4f1; color:#203442; font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif; }
+    #entry { box-sizing:border-box; width:min(880px, calc(100% - 48px)); margin:8vh auto 36px; background:#fff; border:1px solid #dbe2e4; border-radius:14px; overflow:hidden; }
+    #entry header { padding:28px 36px; background:#202f3b; color:#fff; }
+    #entry header p { margin:0; color:#c7d9e3; font-size:14px; }
+    #entry h1 { margin:5px 0 0; font-size:clamp(26px, 4vw, 38px); line-height:1.3; }
+    #entry section { padding:24px 36px; }
+    #entry section + section { border-top:1px solid #e0e5e7; }
+    #entry h2 { margin:0 0 8px; font-size:22px; }
+    #entry p { margin:0 0 14px; }
+    #entry .links { display:flex; flex-wrap:wrap; align-items:center; gap:10px 20px; }
+    #entry a { color:#255a74; text-underline-offset:4px; }
+    #entry a:hover { text-decoration-thickness:2px; }
+    #entry a:focus-visible { outline:2px solid #377997; outline-offset:4px; }
+    #entry .primary { display:inline-block; padding:8px 16px; background:#254e66; border-radius:7px; color:#fff; text-decoration:none; font-weight:bold; }
+    #entry .primary:hover { background:#173b52; }
+  </style>
+</head>
+<body>
+  <main id="entry">
+    <header>
+      <p>PeMS08 · 城市交通流量预测课程项目</p>
+      <h1>域流实验工作区</h1>
+    </header>
+    <section aria-labelledby="launch-title">
+      <h2 id="launch-title">启动实验工作区</h2>
+      <p id="launch-status" role="status">先双击同目录的「启动现场训练.bat」，保持服务窗口打开。服务启动后会启动实验工作区。</p>
+      <div class="links">
+        <a id="open-workspace" class="primary" href="http://127.0.0.1:8766/#data">进入实验工作区 →</a>
+      </div>
+    </section>
+    <section aria-labelledby="materials-title">
+      <h2 id="materials-title">答辩材料</h2>
+      <div class="links">
+        <a href="答辩/答辩演示（应用背景增强版）.pptx" download>答辩 PPT</a>
+        <a href="答辩/答辩提纲（应用背景增强版）.txt">五分钟提纲</a>
+        <a href="答辩/全过程演示.mp4">全过程录屏</a>
+      </div>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const link = document.getElementById("open-workspace");
+      if (/^#(data|window|training|models|forecast|evaluation)$/.test(location.hash)) {
+        const target = new URL(link.href);
+        target.hash = location.hash;
+        link.href = target.href;
+      }
+      // A file:// page cannot read the API response across origins. Check a known image instead.
+      const probe = new Image();
+      probe.onload = () => location.replace(link.href);
+      probe.src = new URL("/brand.svg?entry=" + Date.now(), link.href).href;
+    })();
+  </script>
+</body>
+</html>

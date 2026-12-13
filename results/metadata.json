@@ -1,0 +1,153 @@
+{
+  "start": "2016-07-01T00:00:00",
+  "frequency_minutes": 5,
+  "source_shape": [
+    17856,
+    170,
+    3
+  ],
+  "flow_channel": 0,
+  "stations": [
+    0,
+    11,
+    22,
+    33,
+    45,
+    56,
+    67,
+    78,
+    90,
+    101,
+    112,
+    123,
+    135,
+    146,
+    157,
+    169
+  ],
+  "mean": [
+    335.4145202636719,
+    220.84750366210938,
+    385.29156494140625,
+    12.4375,
+    306.1289367675781,
+    246.90475463867188,
+    230.74887084960938,
+    198.96621704101562,
+    183.99549865722656,
+    221.9464111328125,
+    129.37640380859375,
+    367.9908142089844,
+    209.9791717529297,
+    105.18618774414062,
+    309.7330017089844,
+    25.83286476135254
+  ],
+  "std": [
+    150.49826049804688,
+    87.40602111816406,
+    166.78221130371094,
+    9.426728248596191,
+    163.6829071044922,
+    103.72884368896484,
+    72.44761657714844,
+    117.60990905761719,
+    84.57715606689453,
+    98.73722076416016,
+    60.04111099243164,
+    169.15586853027344,
+    87.16866302490234,
+    55.54584884643555,
+    129.17559814453125,
+    17.958362579345703
+  ],
+  "train_end": 10656,
+  "val_end": 14112,
+  "test_end": 17856,
+  "history": 12,
+  "horizons": [
+    1,
+    2,
+    3
+  ],
+  "seed": 2026,
+  "features": [
+    "normalized_flow",
+    "observed",
+    "sin_day",
+    "cos_day",
+    "sin_week",
+    "cos_week"
+  ],
+  "period_hours": {
+    "morning": [
+      7,
+      9
+    ],
+    "evening": [
+      17,
+      19
+    ]
+  },
+  "start_convention": "Local calendar inferred from the published PeMS08 interval and 288 steps/day. NPZ has no timestamp field.",
+  "data_sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+  "python": "3.13.9",
+  "torch": "2.9.1+cpu",
+  "numpy": "2.5.4",
+  "device": "cpu",
+  "threads": 3,
+  "epochs_max": 10,
+  "train_samples_per_epoch": 24576,
+  "batch": 256,
+  "lr": 0.003,
+  "patience": 4,
+  "weight_decay": 0.0001,
+  "loss_beta": 0.15,
+  "optimizer": "AdamW",
+  "augmentation_probability": 0.4,
+  "augmentation_max_gap": 6,
+  "validation_criterion": "minimum clean pooled validation MAE in original units",
+  "width_candidates": [
+    16,
+    32
+  ],
+  "model_configs": {
+    "gru_time": {
+      "model": "gru_time",
+      "architecture": "gru",
+      "hidden": 32,
+      "calendar": true,
+      "augmentation": false,
+      "best_epoch": 10,
+      "val_mae": 15.42723213480755
+    },
+    "gru_robust": {
+      "model": "gru_robust",
+      "architecture": "gru",
+      "hidden": 32,
+      "calendar": true,
+      "augmentation": true,
+      "best_epoch": 10,
+      "val_mae": 15.514438532095829
+    },
+    "gru_plain": {
+      "model": "gru_plain",
+      "architecture": "gru",
+      "hidden": 32,
+      "calendar": false,
+      "augmentation": false,
+      "best_epoch": 10,
+      "val_mae": 16.263466591797403
+    },
+    "lstm_time": {
+      "model": "lstm_time",
+      "architecture": "lstm",
+      "hidden": 32,
+      "calendar": true,
+      "augmentation": false,
+      "best_epoch": 10,
+      "val_mae": 15.41835906315876
+    }
+  },
+  "training_elapsed_seconds": 24.19
+}
